@@ -112,6 +112,12 @@ My goal is simple: **never stop learning, never stop building.**
 ### 📱 MOBILE DEVELOPMENT
 <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark" alt="Flutter, Dart, and Android Studio" />
 
+### 🧰 TOOLS & PLATFORMS
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker&theme=dark" alt="Git, GitHub, GitHub Actions, and Docker" />
+
+### 🤖 AI & AUTOMATION
+<img src="https://skillicons.dev/icons?i=python,githubactions&theme=dark" alt="Python and GitHub Actions for AI exploration and automation" />
+
 </div>
 
 ---
