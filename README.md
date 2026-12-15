@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/anime-cyberpunk-hero.png" width="100%" alt="Anime cyberpunk developer banner" />
+<img src="./assets/3d-cyberpunk-hero.png" width="100%" alt="3D cyberpunk developer environment" />
 
 <img src="./assets/neon-scanline.svg" width="100%" alt="Animated neon scanline" />
 
