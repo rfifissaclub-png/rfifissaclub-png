@@ -1,0 +1,24 @@
+<svg width="680" height="96" viewBox="0 0 680 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Current development focus</title>
+  <desc id="desc">Animated developer focus labels: full-stack web development, web application building, AI exploration, and creative problem solving.</desc>
+  <rect x="1" y="1" width="678" height="94" rx="14" fill="#080A12" stroke="#8B5CF6" stroke-opacity=".55"/>
+  <rect x="18" y="18" width="10" height="10" rx="5" fill="#F472B6"/>
+  <rect x="36" y="18" width="10" height="10" rx="5" fill="#06B6D4"/>
+  <rect x="54" y="18" width="10" height="10" rx="5" fill="#8B5CF6"/>
+  <text x="84" y="27" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">CURRENT_FOCUS.log</text>
+  <text x="28" y="65" fill="#06B6D4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">&gt; </text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#E5E7EB">
+    <text x="52" y="65">full-stack web development<animate attributeName="opacity" values="1;1;0;0;0;0;0;1" keyTimes="0;.18;.22;.43;.47;.68;.72;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="52" y="65" opacity="0">web application building<animate attributeName="opacity" values="0;0;1;1;0;0;0;0" keyTimes="0;.18;.22;.43;.47;.68;.72;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="52" y="65" opacity="0">AI exploration<animate attributeName="opacity" values="0;0;0;0;1;1;0;0" keyTimes="0;.18;.22;.43;.47;.68;.72;1" dur="12s" repeatCount="indefinite"/></text>
+    <text x="52" y="65" opacity="0">creative problem solving<animate attributeName="opacity" values="0;0;0;0;0;0;1;0" keyTimes="0;.18;.22;.43;.47;.68;.72;1" dur="12s" repeatCount="indefinite"/></text>
+  </g>
+  <rect x="328" y="48" width="2" height="22" fill="#F472B6"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      text:nth-of-type(2) { opacity: 1 !important; }
+      text:nth-of-type(3), text:nth-of-type(4), text:nth-of-type(5) { opacity: 0 !important; }
+      animate { display: none; }
+    }
+  </style>
+</svg>

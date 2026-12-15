@@ -1,0 +1,25 @@
+<svg width="1200" height="58" viewBox="0 0 1200 58" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Neon scanline</title>
+  <desc id="desc">A subtle animated cyan and magenta scanline.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1200" y2="0">
+      <stop stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#8B5CF6"/>
+      <stop offset=".5" stop-color="#06B6D4"/>
+      <stop offset=".75" stop-color="#F472B6"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .scan { animation: sweep 4.5s ease-in-out infinite; transform-origin: center; }
+      .pulse { animation: pulse 2.8s ease-in-out infinite; }
+      @keyframes sweep { 0%, 100% { transform: translateX(-150px); opacity: .45; } 50% { transform: translateX(150px); opacity: 1; } }
+      @keyframes pulse { 0%, 100% { opacity: .25; } 50% { opacity: .9; } }
+      @media (prefers-reduced-motion: reduce) { .scan, .pulse { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1200" height="58" rx="29" fill="#080A12"/>
+  <path class="pulse" d="M24 29H1176" stroke="#06B6D4" stroke-opacity=".2" stroke-width="1" stroke-dasharray="4 12"/>
+  <rect class="scan" x="360" y="27" width="480" height="4" rx="2" fill="url(#g)"/>
+  <circle class="pulse" cx="24" cy="29" r="3" fill="#F472B6"/>
+  <circle class="pulse" cx="1176" cy="29" r="3" fill="#06B6D4"/>
+</svg>

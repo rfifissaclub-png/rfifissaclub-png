@@ -1,76 +1,128 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Youssef Elhansali — web developer" width="100%" />
+  <img src="./assets/anime-cyberpunk-hero.png" alt="Anime-inspired cyberpunk developer at a neon workstation in a futuristic city" width="100%" />
 </div>
-
-<br />
 
 <div align="center">
-  <a href="https://github.com/rfifissaclub-png"><img src="https://img.shields.io/badge/GitHub-rfifissaclub--png-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/rfifissaclub-png?tab=repositories"><img src="https://img.shields.io/badge/Projects-20%2B-2563EB?style=flat-square&logo=github" alt="Projects" /></a>
-  <img src="https://img.shields.io/badge/Focus-Web%20development-0F766E?style=flat-square" alt="Focus: web development" />
-  <img src="https://img.shields.io/badge/Based%20in-Rabat%2C%20Morocco-F59E0B?style=flat-square" alt="Based in Rabat, Morocco" />
+  <img src="./assets/neon-scanline.svg" alt="Animated neon scanline" width="100%" />
 </div>
 
-<br />
+<h1 align="center">Youssef Elhansali</h1>
+<p align="center">
+  <strong>FULL-STACK WEB DEVELOPMENT · AI EXPLORATION · CREATIVE BUILDING</strong><br />
+  <sub>Rabat, Morocco // CMC student // turning ideas into working products</sub>
+</p>
 
-## Hi, I’m Youssef
-
-I’m a web developer and CMC student based in Rabat, Morocco. I build practical interfaces, management tools, and full-stack projects while growing my skills across the web stack.
-
-I enjoy turning an idea into a working product: shaping the interface, connecting the data, and polishing the details that make an application easy to use.
+<p align="center">
+  <a href="https://github.com/rfifissaclub-png"><img src="https://img.shields.io/badge/PROFILE-rfifissaclub--png-080A12?style=for-the-badge&logo=github&logoColor=E5E7EB&labelColor=8B5CF6" alt="GitHub profile" /></a>
+  <a href="https://github.com/rfifissaclub-png?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-21-080A12?style=for-the-badge&logo=github&logoColor=E5E7EB&labelColor=06B6D4" alt="21 public repositories" /></a>
+  <img src="https://img.shields.io/badge/STATUS-LEARNING%20%2F%20SHIPPING-080A12?style=for-the-badge&labelColor=F472B6" alt="Learning and shipping" />
+</p>
 
 ```text
-┌─ currently ──────────────────────────────────────────────┐
-│ learning          full-stack web development              │
-│ building          useful products with clean interfaces  │
-│ exploring         TypeScript · React · PHP · databases    │
-└──────────────────────────────────────────────────────────┘
+╭─ SYSTEM PROFILE ──────────────────────────────────────────╮
+│ identity       Youssef Elhansali                          │
+│ base           Rabat, Morocco                             │
+│ current_mode   learning → building → iterating            │
+│ primary_stack  TypeScript · PHP · JavaScript · Python     │
+│ side_quests    Dart · C++ · creative experiments           │
+╰───────────────────────────────────────────────────────────╯
 ```
 
-## What I work with
+## `>_` About me
+
+I’m a CMC student and web developer based in Rabat. My public work ranges from TypeScript applications and PHP management systems to Python utilities, Flutter projects, and front-end experiments.
+
+I like the whole build loop: shaping an interface, connecting the logic, testing the edges, and learning from the next iteration. I’m currently exploring AI-powered tools and broader full-stack development through hands-on projects.
+
+## `>_` Rotating focus
+
+<div align="center">
+  <img src="./assets/focus-typing.svg" alt="Animated focus list: Full-stack web development, web application building, AI exploration, creative problem solving" width="680" />
+</div>
+
+## `>_` Tech arsenal
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-8B5CF6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F472B6?style=for-the-badge&logo=javascript&logoColor=080A12)
+![PHP](https://img.shields.io/badge/PHP-06B6D4?style=for-the-badge&logo=php&logoColor=080A12)
+![Python](https://img.shields.io/badge/Python-8B5CF6?style=for-the-badge&logo=python&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-06B6D4?style=for-the-badge&logo=dart&logoColor=080A12)
+![C++](https://img.shields.io/badge/C%2B%2B-F472B6?style=for-the-badge&logo=cplusplus&logoColor=080A12)
+![HTML5](https://img.shields.io/badge/HTML5-8B5CF6?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-06B6D4?style=for-the-badge&logo=css3&logoColor=080A12)
+![Git](https://img.shields.io/badge/Git-F472B6?style=for-the-badge&logo=git&logoColor=080A12)
+![GitHub](https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
-## Selected work
+<sub>Languages above are grounded in the languages used across my public repositories. Frameworks and tools are kept out unless they are visible in project metadata or descriptions.</sub>
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [RFS Studio](https://github.com/rfifissaclub-png/rfs-studio) | A modern web project with a TypeScript foundation | TypeScript |
-| [L’or Vert](https://github.com/rfifissaclub-png/l-or-vert) | A TypeScript application built around a clear product experience | TypeScript |
-| [Portfolio](https://github.com/rfifissaclub-png/Portfolio) | Personal portfolio and front-end experiments | CSS |
-| [CMC management app](https://github.com/rfifissaclub-png/MY-CMC) | A management application for Cité des Métiers et des Compétences | TypeScript |
-| [Dev portfolio TP](https://github.com/rfifissaclub-png/tp-git_devportfolio) | A Git and web-development learning project | HTML |
+## `>_` Featured projects
 
-## GitHub activity
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### `01` CMC management app
+
+A web management application for Cité des Métiers et des Compétences, built across TypeScript, PHP, Blade, Dart, and supporting project tooling.
+
+[Open repository →](https://github.com/rfifissaclub-png/MY-CMC)
+
+</td>
+<td width="50%" valign="top">
+
+### `02` Tickets system
+
+A public web project with a substantial PHP and TypeScript codebase, supported by Blade, CSS, JavaScript, Dockerfile, and shell files.
+
+[Open repository →](https://github.com/rfifissaclub-png/tickets-systeme)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### `03` L’or Vert
+
+A TypeScript-led application with a focused front-end codebase and an active recent history.
+
+[Open repository →](https://github.com/rfifissaclub-png/l-or-vert)
+
+</td>
+<td width="50%" valign="top">
+
+### `04` ARIA
+
+“AI Response & Intelligence Assistant” — an AI-oriented mobile project built primarily with Dart and native project tooling.
+
+[Open repository →](https://github.com/rfifissaclub-png/ARIA)
+
+</td>
+</tr>
+</table>
+
+## `>_` GitHub telemetry
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rfifissaclub-png&show_icons=true&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=CBD5E1&icon_color=2DD4BF&ring_color=2563EB&include_all_commits=true" alt="Youssef's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rfifissaclub-png&layout=compact&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=CBD5E1&langs_count=8" alt="Youssef's most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rfifissaclub-png&show_icons=true&hide_border=true&bg_color=080A12&title_color=F472B6&text_color=E5E7EB&icon_color=06B6D4&ring_color=8B5CF6&include_all_commits=true" alt="Youssef's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rfifissaclub-png&layout=compact&hide_border=true&bg_color=080A12&title_color=F472B6&text_color=E5E7EB&langs_count=8" alt="Youssef's most used GitHub languages" />
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake.svg" />
+  <img src="./assets/github-snake.svg" alt="Animated contribution graph snake" width="100%" />
+</picture>
+
+## `>_` Connect
+
+<p align="center">
+  <a href="https://github.com/rfifissaclub-png">GitHub</a> · Rabat, Morocco · Open to learning and collaboration
+</p>
+
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rfifissaclub-png&bg_color=0B1120&color=CBD5E1&line=2DD4BF&point=60A5FA&area=true&hide_border=true" alt="Youssef's contribution graph" width="100%" />
-</div>
-
-## Let’s connect
-
-- **GitHub:** [@rfifissaclub-png](https://github.com/rfifissaclub-png)
-- **Location:** Rabat, Morocco
-- **Open to:** learning, collaboration, and building useful web projects
-
-<br />
-
-<div align="center">
-  <sub>Designed and built with curiosity, code, and consistent practice.</sub>
+  <sub>Designed as a developer identity inside a neon city. Built with real repositories, readable fallbacks, and no JavaScript.</sub>
 </div>
