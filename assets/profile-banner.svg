@@ -1,0 +1,36 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="20" x2="1160" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1120"/>
+      <stop offset="0.55" stop-color="#111C3A"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="850" y1="30" x2="1060" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-100" y="-100" width="1400" height="560" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#93C5FD" stroke-opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="1010" cy="86" r="170" fill="url(#glow)" filter="url(#blur)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <path d="M0 302C198 255 280 344 490 296C700 248 787 90 1200 138" stroke="#2DD4BF" stroke-opacity="0.28" stroke-width="2"/>
+  <path d="M0 326C206 280 298 360 507 313C733 262 835 124 1200 169" stroke="#60A5FA" stroke-opacity="0.22" stroke-width="2"/>
+  <circle cx="1000" cy="88" r="5" fill="#F59E0B"/>
+  <circle cx="1040" cy="116" r="3" fill="#2DD4BF"/>
+  <circle cx="1080" cy="72" r="3" fill="#60A5FA"/>
+  <rect x="84" y="74" width="78" height="4" rx="2" fill="#2DD4BF"/>
+  <text x="84" y="142" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="700">Youssef Elhansali</text>
+  <text x="86" y="185" fill="#BFDBFE" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="500">WEB DEVELOPER  /  BUILDING WITH CURIOSITY</text>
+  <text x="86" y="238" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17">rabat, morocco  ·  typescript  ·  react  ·  php</text>
+  <g opacity="0.9">
+    <rect x="882" y="206" width="214" height="76" rx="12" fill="#0B1120" fill-opacity="0.72" stroke="#60A5FA" stroke-opacity="0.35"/>
+    <text x="908" y="235" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">&gt;_ status</text>
+    <text x="908" y="260" fill="#F8FAFC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">learning · shipping</text>
+  </g>
+</svg>
